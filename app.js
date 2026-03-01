@@ -1,0 +1,48 @@
+d3.select("body")
+    .append("p")
+    .style("color", "green")
+    .style("text-decoration", "underline")
+    .text("This is added from body")
+
+d3.select("#para")
+    .style("color", "red")
+    .style("font-weight", "bold")
+    .text("This is added to para with d3")
+
+const container = d3.select("#container")
+    .append("svg")
+    .attr("width", 500)
+    .attr("height", 500)
+    .style("border", "1px solid black");
+    
+const circles = container.append("circle")
+    .attr("cx", 250)
+    .attr("cy", 250)
+    .attr("r", 45)
+    .attr("fill", "black")
+
+const line1 = container.append("line")
+    .attr("x1", 0)
+    .attr("xy", 0)
+    .attr("x2", 500)
+    .attr("y2", 500)
+    .attr("stroke", "grey")
+    .attr("stroke-width", 10)
+
+const line2 = container.append("line")
+    .attr("x1", 500)
+    .attr("xy", 0)
+    .attr("x2", 0)
+    .attr("y2", 500)
+    .attr("stroke", "grey")
+    .attr("stroke-width", 10)
+
+const rect = container.append("rect")
+    .attr("x", 200)
+    .attr("y", 200)
+    .attr("stroke", "red")
+    .attr("stroke-width", 3)
+    .attr("fill", "none")
+    .attr("width", 100)
+    .attr("height", 100)
+
